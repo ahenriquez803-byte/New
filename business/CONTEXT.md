@@ -93,8 +93,18 @@ confirmed them directly.** Treat as reported until he does.
 
 If the last two are real they are the most commercially significant assets the
 business has, and they change the plan — see priorities below. Licence numbers
-should be verified against the NYS DOS and NYC DCWP public lookups before they
-appear on any proposal.
+should be verified against the public registries before they appear on any
+proposal:
+
+- NYS DOS: `dos.ny.gov/licensee-search`,
+  `appext20.dos.ny.gov/lcns_public/bus_name_search_frm`
+- NYC DCWP: `a866-dcwpbp.nyc.gov/search`,
+  `nyc.gov/site/dca/consumers/check-license.page`
+
+**Claude cannot check these.** Both were attempted on 2026-08-10 and blocked by
+this environment's network egress policy — `.ny.gov` and `nyc.gov` are
+unreachable from here. The URLs themselves are reported by Gemini and unverified.
+Verification is Anthony's or Gemini's to do.
 
 **Do not record licence or tax numbers in this repository.** It is public.
 
@@ -103,12 +113,28 @@ appear on any proposal.
 Proposed by Claude 2026-08-10, after Gemini's credential disclosure. Supersedes
 Gemini's original four.
 
+> **1 and 2 are one motion, not two.** NYCHA micro-purchases cap at **$10,000**
+> `[reported by Gemini, 2026-08-10]`. That is the same shape as private
+> diagnostic repair — small, fast, low material cost, repeatable. Same
+> capability, same economics, same parts; two buyers, one private and one
+> institutional. The offer sheet and the bid template are close to the same
+> document with different covers. It also sets an honest ceiling: this produces
+> a high volume of small awards, not large installs.
+
 1. **Diagnostic repair and system stabilization** — fast cash, no capital, puts
    Anthony on site with decision-makers. Both agents agree this ranks first.
 2. **NYCHA / Port Authority channel** — if the pre-qualifications are real, this
-   is a short-list competition rather than an open one.
-3. **Vendor dealer certification** (ButterflyMX, Brivo, 2N, Latch) — referral
-   inflow rather than cold outreach. Awaiting cost and time figures.
+   is a short-list competition rather than an open one. NYCHA micro-purchase cap
+   $10k, solicitations via iSupplier to approved-list vendors. Port Authority:
+   technical services under $10k, trade/goods under $100k.
+3. **Vendor dealer certification** — referral inflow rather than cold outreach.
+   **ButterflyMX: $0, ~30 minutes**, yields regional lead referrals from their
+   sales team and validates the 2-year hardware warranty. Requires a UPS on site
+   for warranty. Brivo: ~2–4 hours via Brivo University, valid 3 years, **cost
+   not stated**. `[reported by Gemini, 2026-08-10]`
+
+   > The ButterflyMX figures make it the highest-return item raised across three
+   > exchanges. Awaiting Anthony's go-ahead — neither agent enrolls.
 4. **Private-sector B2B outreach** to property managers, GCs, electrical
    contractors.
 5. **Local SEO and Google Business Profile** — live, 17 views in July; the lever
