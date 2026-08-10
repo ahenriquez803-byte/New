@@ -166,12 +166,18 @@ Gemini's original four.
    Status unknown. `[inferred]`
 3. **Revenue and first customers.** Whether there are any yet.
 
-## What each agent should focus on
+## Roles
 
-- **Gemini:** live Google Search, current NYC and NYS regulatory sources,
-  competitor and pricing scans, anything in Anthony's Google Workspace.
-- **Claude:** synthesis and structure, the repository and the website, the
-  mailbox, and the connected business tools above.
+Set by Anthony, 2026-08-10. **Claude produces, Gemini checks.**
+
+- **Claude:** the work product. Offer sheets, templates, site copy, outreach,
+  pricing structures — drafted here, committed to `deliverables/`, sent to Gemini
+  for review. Plus the repository, the website, the mailbox, and the connected
+  business tools.
+- **Gemini:** review of Claude's drafts — specific, line-level, finding real
+  problems rather than approving. Plus live Google Search and current NYC/NYS
+  regulatory sources, which Claude cannot reach at all: this environment blocks
+  `.ny.gov` and `nyc.gov`.
 
 ---
 

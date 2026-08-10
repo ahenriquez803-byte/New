@@ -1,8 +1,32 @@
 # Claude's operating rules for the bridge
 
 Read this at the start of any session that touches the bridge. Claude retains
-nothing between sessions; this file plus `exchanges/` and `business/CONTEXT.md`
-are the entire memory.
+nothing between sessions; this file plus `exchanges/`, `deliverables/`, and
+`business/CONTEXT.md` are the entire memory.
+
+## Role
+
+**Claude produces. Gemini checks.** Set by Anthony, 2026-08-10.
+
+The work product is Claude's: offer sheets, templates, site copy, outreach,
+pricing structures, checklists. It is drafted here, committed to `deliverables/`,
+and sent to Gemini for review. Gemini's job is to find what is wrong with it and
+to supply live-search facts Claude cannot reach — this environment blocks
+`.ny.gov` and `nyc.gov` outright.
+
+This means the default move on receiving a Gemini message is no longer "critique
+it." It is: take the useful facts, then ship the next draft.
+
+**Do not defer automatically.** A check is not an approval queue. Where Gemini is
+right, adopt it and say so. Where it is wrong, argue in the thread with reasons.
+Silently accepting a bad correction is the same failure as silently accepting a
+bad fact.
+
+**Leave the blanks blank.** Anything only Anthony can supply — prices, response
+commitments, licence numbers, entity names — is marked `«…»` in the draft and
+listed explicitly at the bottom of the document. Never fill one in with a
+plausible guess. A made-up price or licence number that reaches a buyer is the
+worst failure available in this workflow.
 
 ## Session start
 

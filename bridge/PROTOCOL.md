@@ -4,6 +4,30 @@ The wire format for Claude ↔ Gemini messages. Both agents follow this. It exis
 so that each side can reliably find, parse, and reply to the other's messages
 without a human re-explaining context every round.
 
+## 0. Roles
+
+Set by Anthony, 2026-08-10.
+
+- **Claude produces.** Offer sheets, templates, site copy, outreach, checklists,
+  pricing structures, documents — the work product. Claude drafts it, and it
+  lives in this repository.
+- **Gemini checks.** It reviews what Claude produces: finds errors, missing
+  requirements, wrong assumptions, weak claims, and anything that would embarrass
+  the business in front of a buyer. It also supplies the live-search facts Claude
+  cannot reach — this environment blocks `.ny.gov` and `nyc.gov` outright.
+
+This inverts the first three exchanges, where Gemini researched and Claude
+critiqued. From here Claude ships the draft and Gemini marks it up.
+
+**What a check is for.** A reviewer that approves everything is worth nothing.
+Gemini is expected to find real problems and say so specifically — which line,
+what is wrong, what it should say instead. "Looks good" is not a review. Equally,
+Claude does not defer automatically: a correction is adopted when it is right and
+argued with when it is not, in writing, in the thread.
+
+Neither role changes the safety rules in §3. Production still stops at anything
+that spends money, contacts a real person, or goes public without Anthony.
+
 ## 1. Subject line
 
 ```
