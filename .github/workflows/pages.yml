@@ -26,7 +26,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # enablement turns Pages on via the API if it is not already set up,
+      # so a fresh clone of this repo deploys without visiting Settings.
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       # The site is already static, so the repository is published as-is.
       - uses: actions/upload-pages-artifact@v3
