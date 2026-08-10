@@ -67,6 +67,31 @@ a { color: var(--brand); text-decoration: none; }
   clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 
+/* --------------------- Keyboard accessibility -------------------- */
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 100;
+  padding: 12px 18px;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 0 0 6px 6px;
+  transition: top .15s ease;
+}
+.skip-link:focus { top: 0; }
+
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+.hero :focus-visible,
+.cta-band :focus-visible,
+.site-footer :focus-visible { outline-color: #fff; }
+
 /* ----------------------------- Buttons --------------------------- */
 
 .btn {
@@ -179,7 +204,7 @@ a { color: var(--brand); text-decoration: none; }
 .hero h1 {
   color: #fff;
   font-size: clamp(29px, 7vw, 52px);
-  max-width: 17ch;
+  max-width: 20ch;
   margin-bottom: .45em;
 }
 
@@ -215,15 +240,23 @@ a { color: var(--brand); text-decoration: none; }
 .split-text h3 { font-size: clamp(20px, 4.6vw, 26px); }
 .split-text p { max-width: 62ch; margin-inline: auto; }
 
-.feature-figure { margin: 0 0 38px; border-radius: var(--radius); overflow: hidden; }
+.feature-figure {
+  position: relative;
+  margin: 0 0 38px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #0b1119;
+}
 .feature-figure img { width: 100%; height: 250px; object-fit: cover; }
 
-/* Placeholder shown until images/nyc-building.jpg is supplied */
+/* Illustration standing in for images/nyc-building.jpg. It is hidden as
+   soon as that photo loads, and revealed if the photo is absent. */
+.skyline { display: none; width: 100%; height: 250px; }
 .feature-figure.img-missing img { display: none; }
-.feature-figure.img-missing {
-  height: 250px;
-  background: linear-gradient(160deg, #24354d 0%, #16202e 60%, #0d141d 100%);
-}
+.feature-figure.img-missing .skyline { display: block; }
+
+.skyline .towers rect { fill: #0e1723; }
+.skyline .windows rect { fill: #74a4f0; }
 
 /* --------------------------- Service cards ----------------------- */
 
@@ -399,7 +432,7 @@ a { color: var(--brand); text-decoration: none; }
   .tiles { grid-template-columns: repeat(3, 1fr); }
   .issues { grid-template-columns: repeat(2, 1fr); gap: 30px 34px; }
 
-  .feature-figure img, .feature-figure.img-missing { height: 340px; }
+  .feature-figure img, .skyline { height: 340px; }
 
   .footer-inner { grid-template-columns: 2fr 1fr 1fr; gap: 40px; }
   .footer-bottom p { text-align: left; }
@@ -436,7 +469,7 @@ a { color: var(--brand); text-decoration: none; }
   .split-text p { margin-inline: 0; }
 
   .feature-figure { margin-block: 54px; }
-  .feature-figure img, .feature-figure.img-missing { height: 420px; }
+  .feature-figure img, .skyline { height: 420px; }
 
   .cards { grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .tiles { grid-template-columns: repeat(5, 1fr); }

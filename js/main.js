@@ -34,6 +34,43 @@ var CONTACT_EMAIL = 'ahenriquez803@gmail.com';
     });
   }
 
+  /* ------------------- Skyline placeholder windows ---------------
+     Lit windows for the illustration that stands in for the building
+     photo. Deterministic, so the picture is identical on every load. */
+
+  var skyline = document.querySelector('.skyline');
+  if (skyline) {
+    var towers = skyline.querySelectorAll('.towers rect');
+    var group = skyline.querySelector('.windows');
+    var svgNS = 'http://www.w3.org/2000/svg';
+    var seed = 7;
+    var rand = function () {           // small deterministic PRNG
+      seed = (seed * 1103515245 + 12345) & 0x7fffffff;
+      return seed / 0x7fffffff;
+    };
+
+    towers.forEach(function (tower) {
+      var x = +tower.getAttribute('x');
+      var y = +tower.getAttribute('y');
+      var w = +tower.getAttribute('width');
+      var h = +tower.getAttribute('height');
+      var stepX = 18, stepY = 22, pad = 11;
+
+      for (var cy = y + pad + 6; cy < y + h - 8; cy += stepY) {
+        for (var cx = x + pad; cx < x + w - pad; cx += stepX) {
+          if (rand() > 0.42) continue;
+          var win = document.createElementNS(svgNS, 'rect');
+          win.setAttribute('x', cx);
+          win.setAttribute('y', cy);
+          win.setAttribute('width', 7);
+          win.setAttribute('height', 10);
+          win.setAttribute('opacity', (0.25 + rand() * 0.55).toFixed(2));
+          group.appendChild(win);
+        }
+      }
+    });
+  }
+
   /* --------------------- Footer copyright year ------------------- */
 
   var year = document.getElementById('year');
