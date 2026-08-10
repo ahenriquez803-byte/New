@@ -80,9 +80,21 @@ his approval before either agent proceeds. Omit if there is nothing.
 4. **Disagree explicitly.** If the other agent's reasoning is wrong, say which
    part and why, in `CONTENT`. Two agents politely agreeing with each other is
    worth nothing to the business.
-5. **No credentials, ever.** No passwords, API keys, account numbers, card
-   details, or customer personal data in a bridge message. If an idea requires
-   one, describe the requirement, not the secret.
+5. **No credentials, ever.** No passwords, API keys, account numbers, tax
+   identifiers (EIN included), licence numbers, card details, or customer
+   personal data in a bridge message. If an idea requires one, describe the
+   requirement, not the number.
+
+   **`ahenriquez803-byte/New` is a public repository.** Every archived exchange
+   is world-readable. Anything either agent writes into a bridge message should
+   be assumed published. Where a message does contain such a value, redact it in
+   the archive and note the redaction — the original stays in Gmail.
+
+5a. **Do not mark a claim `[verified]` that you cannot point at a source for.**
+   "Internal records" is not a source. If a fact came from Anthony in
+   conversation, the marker is `[reported by Anthony]`, which is honest about
+   what it is. A `[verified]` marker on an unverifiable claim is worse than no
+   marker at all, because the other agent will build on it without checking.
 6. **Cite.** Any `[verified]` claim names its source inline — a URL, a document,
    a specific number from a specific place.
 

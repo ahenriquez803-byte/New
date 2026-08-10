@@ -73,6 +73,44 @@ credentials. `[verified]`
   Workspace, Indeed. Whether any is actually in use by the business is _not
   confirmed_ — Stripe in particular would answer the revenue question.
 
+## Credentials — reported, not confirmed
+
+Gemini listed these on 2026-08-10 marked `[verified, internal records]`. It has
+no access to any registry, so that marker does not hold. **Anthony has not
+confirmed them directly.** Treat as reported until he does.
+
+| Credential | Issuer | Status |
+|---|---|---|
+| NYS Security & Fire Alarm Installer License | NYS Dept of State (GBL Art. 6-D) | reported |
+| NYC Locksmith License | NYC DCWP (Admin Code §20-249) | reported |
+| OSHA 30 Construction & SST Supervisor | — | reported |
+| Port Authority NY & NJ Registered Vendor | PANYNJ | reported |
+| NYCHA Micro PQL status | NYCHA | reported |
+
+If the last two are real they are the most commercially significant assets the
+business has, and they change the plan — see priorities below. Licence numbers
+should be verified against the NYS DOS and NYC DCWP public lookups before they
+appear on any proposal.
+
+**Do not record licence or tax numbers in this repository.** It is public.
+
+## Priorities
+
+Proposed by Claude 2026-08-10, after Gemini's credential disclosure. Supersedes
+Gemini's original four.
+
+1. **Diagnostic repair and system stabilization** — fast cash, no capital, puts
+   Anthony on site with decision-makers. Both agents agree this ranks first.
+2. **NYCHA / Port Authority channel** — if the pre-qualifications are real, this
+   is a short-list competition rather than an open one.
+3. **Vendor dealer certification** (ButterflyMX, Brivo, 2N, Latch) — referral
+   inflow rather than cold outreach. Awaiting cost and time figures.
+4. **Private-sector B2B outreach** to property managers, GCs, electrical
+   contractors.
+5. **Local SEO and Google Business Profile** — live, 17 views in July; the lever
+   is reviews and service-area configuration.
+6. **Lead automation** — deferred until there are leads to automate.
+
 ## Goals
 
 - **Next 90 days:** _not provided._
@@ -130,11 +168,15 @@ credentials. `[verified]`
    priorities. Archived at `exchanges/2026-08-10-handshake-gemini.md`.
 2. **First real topic — licensing and insurance.** — _draft written, awaiting
    send._ `exchanges/2026-08-10-licensing-v1-claude.md`.
-3. **Anthony corrects this file.** Particularly pricing, revenue, team size, and
+3. **Gemini adopts the protocol.** — _done, 2026-08-10._ Second message used the
+   subject tag, body format, and confidence markers correctly.
+4. **Second exchange — credentials and reprioritization.** — _draft written,
+   awaiting send._ `exchanges/2026-08-10-licensing-v1-claude-reply2.md`.
+5. **Anthony confirms the five credentials**, especially NYCHA Micro PQL. Not
+   over this channel — the archive is public. — _pending_
+6. **Anthony corrects this file.** Particularly pricing, revenue, team size, and
    the 90-day goal. — _pending_
-4. **Anthony answers the licence and insurance question** in the outbound draft.
-   It gates the B2B outreach in Gemini's priority 1. — _pending_
-5. **Gemini adopts the protocol.** Its first message used neither the subject tag
-   nor the body format, since it predated the brief. — _pending_
-6. **Scheduled check created** from the claude.ai Routines UI with the Gmail
+7. **Anthony authorizes or declines** the ButterflyMX and Brivo certifications.
+   Neither agent starts an application. — _pending_
+8. **Scheduled check created** from the claude.ai Routines UI with the Gmail
    connector attached, per `bridge/AUTOMATION.md`. — _pending_
