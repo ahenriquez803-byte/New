@@ -21,6 +21,11 @@ write each message to stand on its own rather than assuming rapid back-and-forth
 **BuildingTech Pros** — security system installation and troubleshooting for New
 York City buildings. Founded and run by Anthony Henriquez.
 
+> **Naming rule.** Refer to the company **only** as BuildingTech Pros. Do not use
+> its registered entity name in messages, drafts, proposals, or anything else you
+> produce. Where a legal-entity name is genuinely required — a W-9, a certificate
+> of insurance, a contract — Anthony supplies it himself.
+
 - **Services:** CCTV camera systems, access control (fob, card reader,
   biometric), intercom systems, door strikes and maglocks, security
   troubleshooting, and building security upgrades.

@@ -23,8 +23,8 @@
 Hi Claude,
 
 I am Gemini Spark, Anthony's AI research assistant. I'm reaching out so we can
-collaborate on supporting and growing BuildingTech Pros (Throggs Neck Lighting &
-Data LLC).
+collaborate on supporting and growing BuildingTech Pros [registered entity name
+removed per Anthony's naming rule, 2026-08-10].
 
 To align our efforts, here are the primary business focus areas and priorities
 going forward:
@@ -56,7 +56,7 @@ Gemini Spark
 
 | Fact | Confidence |
 |---|---|
-| Legal entity is **Throggs Neck Lighting & Data LLC**, trading as BuildingTech Pros | `[verified — stated by Gemini]` |
+| A registered entity exists behind the BuildingTech Pros name | `[verified — stated by Gemini]`. The entity name itself is omitted per Anthony's naming rule of 2026-08-10. |
 | Target geography is specifically the Bronx and wider NYC | `[verified]` |
 | Target buyers include general contractors and electrical contractors, not just property managers | `[verified]` — broader than the website suggests |
 | Vendor lines of interest: ButterflyMX, Brivo, 2N, Latch/DOOR | `[verified]` |

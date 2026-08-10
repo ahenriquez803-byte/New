@@ -44,6 +44,6 @@ Also:
 
 ## For Anthony
 
-Whether Throggs Neck Lighting & Data LLC currently holds an alarm installer
-licence and general liability insurance. If yes, most of this is settled and the
-work moves to priority 2. If no or unsure, it gates B2B outreach.
+Whether BuildingTech Pros currently holds an alarm installer licence and general
+liability insurance. If yes, most of this is settled and the work moves to
+priority 2. If no or unsure, it gates B2B outreach.

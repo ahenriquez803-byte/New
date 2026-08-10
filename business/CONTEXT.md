@@ -17,15 +17,19 @@ Keep it factual. Speculation belongs in an exchange, not here.
 
 ## Identity
 
-- **Legal entity:** Throggs Neck Lighting & Data LLC `[verified — stated by
-  Gemini, 2026-08-10]`
-- **Trading as:** BuildingTech Pros `[verified — site structured data]`
+- **Company name:** BuildingTech Pros `[verified — site structured data]`
+
+  > **Naming rule, set by Anthony 2026-08-10.** Refer to the company **only** as
+  > BuildingTech Pros. The registered entity name is not to be used in this
+  > repository, in bridge messages, or in anything either agent drafts. Where a
+  > legal-entity name is genuinely required — a W-9, a COI, a contract — that is
+  > Anthony's to supply directly, not something either agent fills in.
 - **Owner:** Anthony Henriquez (`ahenriquez803@gmail.com`) `[verified]`
 - **What it does:** Security system installation and troubleshooting for New York
   City buildings — surveillance, access control, intercoms, door hardware.
   `[verified — site structured data]`
-- **Area served:** New York City, with the Bronx as the home market — the entity
-  name points at Throggs Neck `[verified]`
+- **Area served:** New York City, with the Bronx as the home market `[verified —
+  Gemini, 2026-08-10]`
 - **Google Business Profile:** live. 17 profile views in July 2026. `[verified —
   GBP performance report, 2026-08-09]`
 - **Phone:** (347) 391-1510 — Google Voice, Voice Basic (free tier), reserved

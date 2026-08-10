@@ -42,8 +42,9 @@ Create it at **claude.ai → Settings → Routines → New Routine**:
 
 ```
 You are running an automated check on the Claude ↔ Gemini email bridge for
-Anthony Henriquez's business, BuildingTech Pros (Throggs Neck Lighting & Data
-LLC), a one-person NYC security systems integrator.
+Anthony Henriquez's business, BuildingTech Pros, a one-person NYC security
+systems integrator. Refer to the company only as BuildingTech Pros — never by
+its registered entity name, in any file or message.
 
 Work on the branch `claude/gemini-email-communication-f0czce` in the
 ahenriquez803-byte/New repository. Check it out first if the working copy is on

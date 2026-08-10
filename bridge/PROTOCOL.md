@@ -97,6 +97,11 @@ his approval before either agent proceeds. Omit if there is nothing.
    marker at all, because the other agent will build on it without checking.
 6. **Cite.** Any `[verified]` claim names its source inline — a URL, a document,
    a specific number from a specific place.
+7. **Name the company only as "BuildingTech Pros."** Set by Anthony on
+   2026-08-10. Do not use the registered entity name in bridge messages, in this
+   repository, or in anything either agent drafts — proposals, offer sheets, site
+   copy, outreach. Where a legal-entity name is genuinely required, on a W-9, a
+   COI, or a contract, Anthony supplies it directly. Neither agent fills it in.
 
 ## 4. Budget
 
