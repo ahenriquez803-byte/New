@@ -59,15 +59,26 @@ node tools/generate-images.js
 
 ## Contact form
 
-Static hosting has no server to receive a submission, so the form has two modes,
-controlled at the top of `js/main.js`:
+Static hosting has no server to receive a submission, so the form posts to
+FormSubmit, which forwards it to the address in `CONTACT_EMAIL`. There is no
+account and no API key.
 
-- **Default** — opens the visitor's email app with the details filled in. Works
-  everywhere with zero setup, but relies on the visitor having mail configured.
-- **Recommended** — sign up for a form service such as Formspree or Basin (both
-  have free tiers), then paste the endpoint they give you into `FORM_ENDPOINT`.
-  Submissions then arrive in your inbox directly and the visitor never leaves
-  the page.
+**One-time activation:** the first submission after going live triggers a
+confirmation email from FormSubmit. Click the link in it. Until that is done,
+submissions are held rather than delivered — so send a test through the live
+site yourself before relying on it.
+
+A hidden `_honey` field sits in the form as a spam trap. People never see it;
+bots fill it in, and anything that touches it is discarded before a request is
+made.
+
+To change where submissions go, edit `CONTACT_EMAIL` at the top of `js/main.js`
+— that address is also what the page displays in its contact section, so update
+the matching contact row in `index.html` too.
+
+Setting `FORM_ENDPOINT` to `''` reverts to opening the visitor's mail app
+instead. Any service that accepts a JSON POST (Formspree, Basin, Web3Forms)
+works by putting its endpoint there.
 
 ## Publishing
 

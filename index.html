@@ -379,6 +379,9 @@
       </div>
 
       <form class="contact-form" id="contact-form" novalidate>
+        <!-- Spam trap: hidden from people, irresistible to bots. -->
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+
         <label class="sr-only" for="f-name">Your Name</label>
         <input id="f-name" name="name" type="text" placeholder="Your Name" required>
 

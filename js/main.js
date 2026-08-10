@@ -3,11 +3,16 @@
    ================================================================= */
 
 /* Where the contact form sends to.
-   Leave empty and the form opens the visitor's mail app addressed to you.
-   Paste a Formspree/Basin/Netlify endpoint here to receive submissions
-   in your inbox instead, without the visitor needing a mail app. */
-var FORM_ENDPOINT = '';
+
+   FormSubmit delivers submissions straight to CONTACT_EMAIL. There is no
+   account: the first submission triggers a one-time confirmation email,
+   and everything after that arrives without a further step.
+
+   Set FORM_ENDPOINT to '' to fall back to opening the visitor's mail app
+   instead, or swap in a Formspree/Basin endpoint - anything that accepts
+   a JSON POST works unchanged. */
 var CONTACT_EMAIL = 'ahenriquez803@gmail.com';
+var FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + CONTACT_EMAIL;
 
 (function () {
   'use strict';
@@ -85,6 +90,14 @@ var CONTACT_EMAIL = 'ahenriquez803@gmail.com';
   form.addEventListener('submit', function (e) {
     e.preventDefault();
 
+    // Bots fill in every field they find, including ones a person cannot
+    // see. Anything that touches this one is discarded without a trace.
+    if (form._honey && form._honey.value) {
+      form.reset();
+      note.textContent = 'Thanks - your request has been sent.';
+      return;
+    }
+
     var data = {
       name: form.name.value.trim(),
       email: form.email.value.trim(),
@@ -109,18 +122,37 @@ var CONTACT_EMAIL = 'ahenriquez803@gmail.com';
     }
 
     if (FORM_ENDPOINT) {
+      var submit = form.querySelector('button[type="submit"]');
+      submit.disabled = true;                       // no double-sends
       note.textContent = 'Sending…';
+
+      // The underscore-prefixed keys are FormSubmit settings rather than
+      // form data: a readable subject line, a table-formatted email, and
+      // no interstitial captcha page (this is a background request).
+      var payload = {
+        name: data.name,
+        email: data.email,
+        phone: data.phone || '-',
+        need: data.need || '-',
+        message: data.message,
+        _subject: 'Consultation request from ' + data.name,
+        _template: 'table',
+        _captcha: 'false'
+      };
+
       fetch(FORM_ENDPOINT, {
         method: 'POST',
         headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
-        body: JSON.stringify(data)
+        body: JSON.stringify(payload)
       }).then(function (res) {
         if (!res.ok) throw new Error('Request failed');
         form.reset();
         note.textContent = 'Thanks — your request has been sent. We’ll be in touch shortly.';
       }).catch(function () {
-        note.textContent = 'Something went wrong. Please call or email us directly.';
+        note.textContent = 'Something went wrong. Please call or text us at (347) 391-1510.';
         note.classList.add('error');
+      }).then(function () {
+        submit.disabled = false;
       });
       return;
     }
