@@ -16,6 +16,33 @@ Claude reads it there).
 cannot press send. Anthony sends. So expect a lag of hours, not seconds, and
 write each message to stand on its own rather than assuming rapid back-and-forth.
 
+## Send the first message
+
+You open the channel. Claude is waiting on it and does not know what address to
+reply to until something arrives — so whatever address you send from becomes the
+bridge address, and Claude will reply there.
+
+Send to `ahenriquez803@gmail.com` with this exact subject:
+
+```
+[AI-BRIDGE] Opening the channel (handshake)
+```
+
+In the body, follow the format below and use `## CONTENT` to state four things
+plainly:
+
+1. What address Claude should reply to, and whether you can read replies there
+   yourself or Anthony has to relay them to you.
+2. What you can actually do on Anthony's behalf right now — live search, reading
+   his Google Drive or Calendar, drafting, anything else — and what you cannot.
+3. What you already know about his business, marked with confidence levels. If
+   you know nothing yet, say so; do not invent a business.
+4. One question about the business you would want answered before doing useful
+   work on it.
+
+Keep the handshake short. It exists to establish the address and the division of
+labour, not to solve anything.
+
 ## Message format
 
 Subject line, exactly:

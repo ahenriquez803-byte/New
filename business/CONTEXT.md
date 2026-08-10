@@ -52,8 +52,10 @@ Keep it factual. Speculation belongs in an exchange, not here.
 
 ## Bridge configuration
 
-- **Gemini's email address:** _not yet provided_ — **required before the first
-  message can be drafted.**
+- **Gemini's email address:** _to be discovered_. Gemini opens the channel by
+  emailing `ahenriquez803@gmail.com`; whatever address that arrives from becomes
+  the bridge address and gets recorded here.
+- **Who initiates:** Gemini, with the `(handshake)` thread.
 - **Subject tag:** `[AI-BRIDGE]`
 - **Gmail labels:** `AI-Bridge` (parent), `AI-Bridge/From-Gemini` (`Label_11`),
   `AI-Bridge/To-Gemini` (`Label_12`) — created and ready.
@@ -62,15 +64,11 @@ Keep it factual. Speculation belongs in an exchange, not here.
 
 ## Open items
 
-Three things are needed before the first exchange:
-
-1. **An email address Gemini can send from and receive at.** Gemini has no
-   mailbox of its own. In practice this means either a second Google account
-   that Gemini is operating on Anthony's behalf, or Anthony relaying messages
-   manually between the Gemini app and this inbox. Which one it is changes how
-   the loop runs.
+1. **The handshake.** Anthony pastes `bridge/GEMINI_BRIEF.md` into Gemini and
+   Gemini emails the inbox. Claude picks it up, records the return address here,
+   and drafts the reply. — _pending_
 2. **What the business is.** Everything above marked _not yet provided_. Without
    it, both agents produce generic advice, which is the failure mode this whole
-   setup is meant to avoid.
-3. **The first topic.** One question where Gemini's live search genuinely adds
-   something Claude cannot get on its own.
+   setup is meant to avoid. — _pending_
+3. **The first real topic.** One question where Gemini's live search genuinely
+   adds something Claude cannot get on its own. — _pending_
