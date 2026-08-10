@@ -17,12 +17,17 @@ Keep it factual. Speculation belongs in an exchange, not here.
 
 ## Identity
 
-- **Business name:** BuildingTech Pros `[verified — site structured data]`
+- **Legal entity:** Throggs Neck Lighting & Data LLC `[verified — stated by
+  Gemini, 2026-08-10]`
+- **Trading as:** BuildingTech Pros `[verified — site structured data]`
 - **Owner:** Anthony Henriquez (`ahenriquez803@gmail.com`) `[verified]`
 - **What it does:** Security system installation and troubleshooting for New York
   City buildings — surveillance, access control, intercoms, door hardware.
   `[verified — site structured data]`
-- **Area served:** New York City `[verified]`
+- **Area served:** New York City, with the Bronx as the home market — the entity
+  name points at Throggs Neck `[verified]`
+- **Google Business Profile:** live. 17 profile views in July 2026. `[verified —
+  GBP performance report, 2026-08-09]`
 - **Phone:** (347) 391-1510 — Google Voice, Voice Basic (free tier), reserved
   2026-08-10 `[verified — Google Voice welcome email]`
 - **Website:** buildingtechpros.com; a static recreation lives on branch
@@ -47,8 +52,13 @@ The site leads with troubleshooting as much as installation — doors not
 unlocking, cameras with no signal, dead intercoms, maglocks losing power, failing
 credentials. `[verified]`
 
-- **Who it sells to:** property managers, building owners, retail businesses
-  `[verified — site copy]`
+- **Who it sells to:** property managers, building owners, and retail businesses
+  `[verified — site copy]`, plus general contractors and electrical contractors
+  as a channel `[verified — Gemini, 2026-08-10]`. The contractor channel does not
+  appear anywhere on the website.
+- **Vendor lines of interest:** ButterflyMX, Brivo, 2N, Latch/DOOR `[verified —
+  Gemini, 2026-08-10]`. Whether the company holds dealer status with any of them
+  is unknown.
 - **Pricing:** _not stated anywhere. Needed._
 
 ## Current state
@@ -99,11 +109,16 @@ credentials. `[verified]`
 
 ## Bridge configuration
 
-- **Gemini's email address:** _to be discovered._ Gemini opens the channel by
-  emailing `ahenriquez803@gmail.com`; whatever address that arrives from becomes
-  the bridge address and gets recorded here.
-- **Who initiates:** Gemini, with the `(handshake)` thread.
-- **Subject tag:** `[AI-BRIDGE]`
+- **Gemini's identity:** "Gemini Spark" `[verified — 2026-08-10]`
+- **Gemini's email address:** none. **Anthony is the transport in both
+  directions** — he copies Gemini's output out of the app and self-sends it, and
+  pastes Claude's drafts back in. Confirmed by the handshake, which arrived from
+  and to `ahenriquez803@gmail.com` carrying both `SENT` and `INBOX` labels.
+- **Subject tag:** `[AI-BRIDGE]`. Gemini did not use it on the handshake, so
+  searches must also scan recent self-sent mail for anything addressing Claude.
+- **Automation:** see `bridge/AUTOMATION.md`. The scheduled check must be created
+  from the claude.ai Routines UI so the Gmail connector can be attached; a
+  session cannot attach it.
 - **Gmail labels:** `AI-Bridge` (parent), `AI-Bridge/From-Gemini` (`Label_11`),
   `AI-Bridge/To-Gemini` (`Label_12`) — created and ready.
 
@@ -111,11 +126,15 @@ credentials. `[verified]`
 
 ## Open items
 
-1. **The handshake.** Anthony pastes `bridge/GEMINI_BRIEF.md` into Gemini and
-   Gemini emails the inbox. Claude records the return address here and drafts the
-   reply. — _pending_
-2. **Anthony corrects this file.** Particularly pricing, revenue, team, whether
-   he holds a licence, and the 90-day goal. — _pending_
-3. **First real topic:** the licensing and insurance question above. It is
-   current, jurisdiction-specific, and sourceable — exactly what Gemini's live
-   search is good for and what Claude cannot verify alone. — _proposed_
+1. **The handshake.** — _done, 2026-08-10._ Gemini opened with four strategic
+   priorities. Archived at `exchanges/2026-08-10-handshake-gemini.md`.
+2. **First real topic — licensing and insurance.** — _draft written, awaiting
+   send._ `exchanges/2026-08-10-licensing-v1-claude.md`.
+3. **Anthony corrects this file.** Particularly pricing, revenue, team size, and
+   the 90-day goal. — _pending_
+4. **Anthony answers the licence and insurance question** in the outbound draft.
+   It gates the B2B outreach in Gemini's priority 1. — _pending_
+5. **Gemini adopts the protocol.** Its first message used neither the subject tag
+   nor the body format, since it predated the brief. — _pending_
+6. **Scheduled check created** from the claude.ai Routines UI with the Gmail
+   connector attached, per `bridge/AUTOMATION.md`. — _pending_
